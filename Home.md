@@ -1,0 +1,1 @@
+Comentariamos cosas repetitivas que nos simplificarian la faena
